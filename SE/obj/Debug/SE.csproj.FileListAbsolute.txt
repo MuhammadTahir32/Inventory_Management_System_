@@ -1,0 +1,337 @@
+D:\WebDev\SE\SE\bin\SE.dll.config
+D:\WebDev\SE\SE\bin\SE.dll
+D:\WebDev\SE\SE\bin\SE.pdb
+D:\WebDev\SE\SE\bin\roslyn\csc.exe
+D:\WebDev\SE\SE\bin\roslyn\csc.exe.config
+D:\WebDev\SE\SE\bin\roslyn\csc.rsp
+D:\WebDev\SE\SE\bin\roslyn\csi.exe
+D:\WebDev\SE\SE\bin\roslyn\csi.exe.config
+D:\WebDev\SE\SE\bin\roslyn\csi.rsp
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.Managed.Core.targets
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\WebDev\SE\SE\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\WebDev\SE\SE\bin\roslyn\System.AppContext.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Collections.Immutable.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Console.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Globalization.Calendars.dll
+D:\WebDev\SE\SE\bin\roslyn\System.IO.Compression.dll
+D:\WebDev\SE\SE\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\WebDev\SE\SE\bin\roslyn\System.IO.FileSystem.dll
+D:\WebDev\SE\SE\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Net.Http.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Net.Sockets.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Reflection.Metadata.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\WebDev\SE\SE\bin\roslyn\System.ValueTuple.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Xml.XmlDocument.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Xml.XPath.dll
+D:\WebDev\SE\SE\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\WebDev\SE\SE\bin\roslyn\vbc.exe
+D:\WebDev\SE\SE\bin\roslyn\vbc.exe.config
+D:\WebDev\SE\SE\bin\roslyn\vbc.rsp
+D:\WebDev\SE\SE\bin\roslyn\VBCSCompiler.exe
+D:\WebDev\SE\SE\bin\roslyn\VBCSCompiler.exe.config
+D:\WebDev\SE\SE\bin\Antlr3.Runtime.dll
+D:\WebDev\SE\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\WebDev\SE\SE\bin\Microsoft.Web.Infrastructure.dll
+D:\WebDev\SE\SE\bin\Newtonsoft.Json.dll
+D:\WebDev\SE\SE\bin\System.Web.Helpers.dll
+D:\WebDev\SE\SE\bin\System.Web.Mvc.dll
+D:\WebDev\SE\SE\bin\System.Web.Optimization.dll
+D:\WebDev\SE\SE\bin\System.Web.Razor.dll
+D:\WebDev\SE\SE\bin\System.Web.WebPages.Deployment.dll
+D:\WebDev\SE\SE\bin\System.Web.WebPages.dll
+D:\WebDev\SE\SE\bin\System.Web.WebPages.Razor.dll
+D:\WebDev\SE\SE\bin\WebGrease.dll
+D:\WebDev\SE\SE\bin\System.Web.Helpers.xml
+D:\WebDev\SE\SE\bin\System.Web.Mvc.xml
+D:\WebDev\SE\SE\bin\System.Web.Optimization.xml
+D:\WebDev\SE\SE\bin\System.Web.Razor.xml
+D:\WebDev\SE\SE\bin\System.Web.WebPages.xml
+D:\WebDev\SE\SE\bin\System.Web.WebPages.Deployment.xml
+D:\WebDev\SE\SE\bin\System.Web.WebPages.Razor.xml
+D:\WebDev\SE\SE\bin\Newtonsoft.Json.xml
+D:\WebDev\SE\SE\bin\Antlr3.Runtime.pdb
+D:\WebDev\SE\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\WebDev\SE\SE\obj\Debug\SE.csproj.CoreCompileInputs.cache
+D:\WebDev\SE\SE\obj\Debug\SE.csproj.CopyComplete
+D:\WebDev\SE\SE\obj\Debug\SE.dll
+D:\WebDev\SE\SE\obj\Debug\SE.pdb
+D:\WebDev\SE\SE\bin\EntityFramework.dll
+D:\WebDev\SE\SE\bin\EntityFramework.SqlServer.dll
+D:\WebDev\SE\SE\bin\EntityFramework.xml
+D:\WebDev\SE\SE\bin\EntityFramework.SqlServer.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\SE.dll.config
+E:\SE_Fixed\SE_Fixed\SE\bin\SE.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\SE.pdb
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\csc.exe
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\csc.exe.config
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\csc.rsp
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\csi.exe
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\csi.exe.config
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\csi.rsp
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.Managed.Core.targets
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.AppContext.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Collections.Immutable.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Console.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Globalization.Calendars.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.IO.Compression.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.IO.FileSystem.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Net.Http.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Net.Sockets.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Reflection.Metadata.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.ValueTuple.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Xml.XmlDocument.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Xml.XPath.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\vbc.exe
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\vbc.exe.config
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\vbc.rsp
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\VBCSCompiler.exe
+E:\SE_Fixed\SE_Fixed\SE\bin\roslyn\VBCSCompiler.exe.config
+E:\SE_Fixed\SE_Fixed\SE\bin\Antlr3.Runtime.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\EntityFramework.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\EntityFramework.SqlServer.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\Microsoft.Web.Infrastructure.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\Newtonsoft.Json.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Helpers.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Mvc.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Optimization.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Razor.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.WebPages.Deployment.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.WebPages.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.WebPages.Razor.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\WebGrease.dll
+E:\SE_Fixed\SE_Fixed\SE\bin\EntityFramework.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\EntityFramework.SqlServer.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Helpers.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Mvc.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Optimization.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.Razor.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.WebPages.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.WebPages.Deployment.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\System.Web.WebPages.Razor.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\Newtonsoft.Json.xml
+E:\SE_Fixed\SE_Fixed\SE\bin\Antlr3.Runtime.pdb
+E:\SE_Fixed\SE_Fixed\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\SE_Fixed\SE_Fixed\SE\obj\Debug\SE.csproj.AssemblyReference.cache
+E:\SE_Fixed\SE_Fixed\SE\obj\Debug\SE.csproj.CoreCompileInputs.cache
+E:\SE_Fixed\SE_Fixed\SE\obj\Debug\SE.csproj.CopyComplete
+E:\SE_Fixed\SE_Fixed\SE\obj\Debug\SE.dll
+E:\SE_Fixed\SE_Fixed\SE\obj\Debug\SE.pdb
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\SE.dll.config
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\SE.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\SE.pdb
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\csc.exe
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\csc.exe.config
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\csc.rsp
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\csi.exe
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\csi.exe.config
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\csi.rsp
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.AppContext.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Console.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.IO.Compression.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Net.Http.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Net.Sockets.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.ValueTuple.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Xml.XPath.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\vbc.exe
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\vbc.exe.config
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\vbc.rsp
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\VBCSCompiler.exe
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Antlr3.Runtime.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\EntityFramework.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\EntityFramework.SqlServer.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Newtonsoft.Json.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Helpers.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Mvc.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Optimization.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Razor.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.WebPages.Deployment.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.WebPages.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.WebPages.Razor.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\WebGrease.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\EntityFramework.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\EntityFramework.SqlServer.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Helpers.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Mvc.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Optimization.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.Razor.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.WebPages.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.WebPages.Deployment.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\System.Web.WebPages.Razor.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Newtonsoft.Json.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Antlr3.Runtime.pdb
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\obj\Debug\SE.csproj.CoreCompileInputs.cache
+C:\Users\theab\Downloads\web_class_project\SE\SE\obj\Debug\SE.csproj.CopyComplete
+C:\Users\theab\Downloads\web_class_project\SE\SE\obj\Debug\SE.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\obj\Debug\SE.pdb
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.Configuration.ConfigurationBuilders.Base.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.Configuration.ConfigurationBuilders.UserSecrets.dll
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.Configuration.ConfigurationBuilders.Base.xml
+C:\Users\theab\Downloads\web_class_project\SE\SE\bin\Microsoft.Configuration.ConfigurationBuilders.UserSecrets.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\SE.dll.config
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\SE.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\SE.pdb
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\csc.exe
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\csc.exe.config
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\csc.rsp
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\csi.exe
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\csi.exe.config
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\csi.rsp
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.AppContext.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Console.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.IO.Compression.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Net.Http.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Net.Sockets.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.ValueTuple.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Xml.XPath.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\vbc.exe
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\vbc.exe.config
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\vbc.rsp
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\VBCSCompiler.exe
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Antlr3.Runtime.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\EntityFramework.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\EntityFramework.SqlServer.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.Configuration.ConfigurationBuilders.Base.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.Configuration.ConfigurationBuilders.UserSecrets.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Newtonsoft.Json.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Helpers.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Mvc.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Optimization.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Razor.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.WebPages.Deployment.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.WebPages.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.WebPages.Razor.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\WebGrease.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\EntityFramework.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\EntityFramework.SqlServer.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.Configuration.ConfigurationBuilders.Base.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.Configuration.ConfigurationBuilders.UserSecrets.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Helpers.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Mvc.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Optimization.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.Razor.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.WebPages.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.WebPages.Deployment.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\System.Web.WebPages.Razor.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Newtonsoft.Json.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Antlr3.Runtime.pdb
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\obj\Debug\SE.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\obj\Debug\SE.csproj.CopyComplete
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\obj\Debug\SE.dll
+C:\Users\DELL\Desktop\web conifg\Inventory_Management_System_\SE\obj\Debug\SE.pdb

@@ -1,0 +1,735 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\DELL\Desktop\web conifg\web_final</_PublishTargetUrl>
+    <History>True|2026-07-02T01:29:37.3808732Z;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.dll">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.SqlServer.dll">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Configuration.ConfigurationBuilders.Base.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Configuration.ConfigurationBuilders.UserSecrets.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Win32.Primitives.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Globalization.Calendars.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.ZipFile.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Http.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Sockets.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Threading.Tasks.Extensions.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/SE.dll">
+      <publishTime>07/02/2026 06:29:36</publishTime>
+    </File>
+    <File Include="bin/SE.pdb">
+      <publishTime>07/02/2026 06:29:36</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>07/02/2026 03:17:52</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/css/bootstrap.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/css/custom.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/css/font-awesome.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/font-awesome/fonts/fontawesome-webfontba72.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/font-awesome/fonts/fontawesome-webfontba72.svg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/font-awesome/fonts/fontawesome-webfontba72.ttf">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/font-awesome/fonts/fontawesome-webfontba72.woff">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/font-awesome/fonts/fontawesome-webfontd41d.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/fonts/glyphicons-halflings-regular.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/fonts/glyphicons-halflings-regular.svg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/fonts/glyphicons-halflings-regular.woff">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/fonts/glyphicons-halflings-regulard41d.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/img/1.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/img/2.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/img/3.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/img/4.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/img/find_user.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/bootstrap.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/custom.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/dataTables/dataTables.bootstrap.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/dataTables/dataTables.bootstrap.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/dataTables/jquery.dataTables.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/jquery-1.10.2.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/jquery.metisMenu.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/morris/morris-0.4.3.min.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/morris/morris.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Admin/assets/js/morris/raphael-2.1.0.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css.map">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css.map">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css.map">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css.map">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/all.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/baguetteBox.min.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/bootsnav.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/bootstrap-select.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/bootstrap.min.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/carousel-ticker.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/code_animate.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/custom.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/jquery-ui.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/owl.carousel.min.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/responsive.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/style.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/css/superslides.css">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/about-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/all-bg-title.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/apple-touch-icon.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/banner-01.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/banner-02.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/banner-03.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/big-img-01.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/big-img-02.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/big-img-03.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/blog-img-01.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/blog-img-02.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/blog-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/favicon.ico">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-1.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-2.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-3.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-pro-01.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-pro-02.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-pro-03.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/img-pro-04.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/ins-bg.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-01.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-02.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-03.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-04.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-05.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-06.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-07.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-08.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/instagram-img-09.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/logo.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/payment-icon/1.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/payment-icon/2.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/payment-icon/3.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/payment-icon/5.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/payment-icon/7.png">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/shirt-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/shoes-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/smp-img-01.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/smp-img-02.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/smp-img-03.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/t-shirts-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/wallet-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/women-bag-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/images/women-shoes-img.jpg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/baguetteBox.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/bootsnav.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/bootstrap-select.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/bootstrap.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/contact-form-script.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/custom.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/form-validator.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/images-loded.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/inewsticker.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/isotope.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/jquery-3.2.1.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/jquery-ui.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/jquery.nicescroll.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/jquery.superslides.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/owl.carousel.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/js/popper.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/php/form-process.php">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-brands-400.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-brands-400.svg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-brands-400.ttf">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-brands-400.woff">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-brands-400.woff2">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-regular-400.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-regular-400.svg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-regular-400.ttf">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-regular-400.woff">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-regular-400.woff2">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-solid-900.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-solid-900.svg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-solid-900.ttf">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-solid-900.woff">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Content/User/webfonts/fa-solid-900.woff2">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff2">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.min.map">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.min.map">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.min.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.8.3.js">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Admins/Create.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Admins/Delete.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Admins/Details.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Admins/Edit.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Admins/Index.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Categories/Create.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Categories/Delete.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Categories/Details.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Categories/Edit.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Categories/Index.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Home/About.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Home/Contact.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Home/indexadmin.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Home/Indexuser.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Home/login.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Products/Create.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Products/Delete.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Products/Details.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Products/Edit.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Products/Index.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layoutadmin.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layoutuser.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>07/02/2026 03:17:51</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>07/02/2026 04:19:19</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
